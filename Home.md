@@ -1,21 +1,14 @@
-## Project Title
-Write the name of your project here.
-Example: “Smart Composting System”
+Project Title: P.L.A.N.T.S.
 ___
 
-## Problem Statement
-Briefly describe the problem you're solving and why it matters.
-Example: “Urban homes lack consistent plant care when owners are away. This system automates watering based on soil moisture levels.”
+Sustainability| Plants are living| MUSIC | entertainment
+
+Solution: transmitting music through plants. Movement etc.
 ___
 
-## Solution
-Summarize how your project solves the problem using technology/design.
+
 ___
 
-## Additional Information
-Is there any additional information you would like to share about this project - inspiration, future goals etc
-___
-
-## TLDR
-Describe your project in 140 characters
+Description:
+Our project explores the hidden electrical life of plants by turning it into music. Every plant produces tiny bioelectric signals as it responds to light, touch, water, and its surroundings. Using sensors and ECG electrodes attached to leaves or stems, we capture these faint voltage changes and amplify them so they can be measured accurately. A microcontroller then reads the signals, filters out noise, and converts the changing values into musical elements such as pitch, rhythm, and volume. These notes are transmitted wirelessly to a speaker or software synthesizer, letting the plant play its own composition in real time. When someone touches a leaf or the lighting changes, the music shifts with it. The project blends electronics, biology, and sound design, encouraging people to notice
 ___
