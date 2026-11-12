@@ -1,6 +1,5 @@
-## DAY 2
-
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+During Day 2, we worked on learning about 3D printing, laser cutting and prototyping. We explored how digital designs can be turned into physical objects and how to develop our ideas into real products. We also got hands-on experience with different power tools, such as saws and sanding machines. We learned how to cut materials into different shapes using saws and smooth rough edges and surfaces using sanding machines. This helped us understand how different tools are used when making a prototype. Some challenges we faced were learning how to use the machines correctly and understanding which tools were best for different tasks. We also had an introduction to GitHub, where we learned how it can be used to store, manage and share project files. Overall, we learned how to work with different tools, understand the prototyping process and turn ideas into physical objects.
+![Uploading WhatsApp Image 2026-11-12 at 3.30.21 PM.jpeg…]()
+<img width="1200" height="1600" alt="WhatsApp Image 2026-11-12 at 3 30 22 PM" src="https://github.com/user-attachments/assets/1d0c486c-d3db-47ac-a8cc-d1d5fc327da1" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-11-12 at 3 30 22 PM (1)" src="https://github.com/user-attachments/assets/54e9041a-4d42-4247-93ce-c58c7e2941ba" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-11-12 at 3 30 22 PM (2)" src="https://github.com/user-attachments/assets/dd445ca7-709e-415e-9dd3-6dad7e1b4ebe" />
