@@ -1,6 +1,3 @@
-## DAY 3
+During Day 3, we started with a morning briefing and the daily challenge before moving on to team prototyping. We spent most of the day working together to develop our ideas and turn them into a physical prototype. We discussed different ways to design and improve our project, shared ideas and worked together to solve problems that came up during the building process. We used different tools and materials to shape, cut, join and improve the parts of our prototype. One of the main challenges was making sure that all the parts fitted together properly and that our design worked as planned. We also had to communicate effectively and divide the work between team members to complete tasks more efficiently. Towards the end of the day, we updated our work on GitHub to keep track of our progress and project files. Overall, we learned the importance of teamwork, planning, problem-solving and improving a prototype through testing. We ended the day with a social activity and dinner.
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+<img width="960" height="1280" alt="WhatsApp Image 2026-11-11 at 12 20 40 PM" src="https://github.com/user-attachments/assets/85356284-dd3b-4987-b354-588d909552bf" />
