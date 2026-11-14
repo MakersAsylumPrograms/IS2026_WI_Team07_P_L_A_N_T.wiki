@@ -1,6 +1,2 @@
-## DAY 6
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+Storytelling Workshop The team participated in a storytelling workshop, where they learned how to present their ideas clearly and explain the purpose and thinking behind their project. Team Prototyping with Mentors The team continued developing their project with guidance from external mentors. They discussed ideas, received feedback and worked on improving their prototype and design. Design Improvements The team worked together to make changes to their prototype, solve problems and improve different components. They used the mentors' suggestions to make their project better. GitHub Updation The team updated their GitHub repository with the latest project files and progress.
